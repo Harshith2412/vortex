@@ -1,0 +1,26 @@
+# ─── Post-Quantum KEMs ────────────────────────────────────────
+# ML-KEM-1024 (NIST FIPS 203 / Kyber)
+kyber-py>=1.0.0
+
+# pqcrypto includes BIKE-L3 and other PQ primitives
+# Covers macOS arm64 (Apple Silicon), Linux x86_64
+pqcrypto>=0.4.0
+
+# ─── MAC / Hash ───────────────────────────────────────────────
+# BLAKE3 keyed hash — VORTEX-MAC
+blake3>=0.4.1
+
+# ─── Cryptographic primitives ─────────────────────────────────
+# Used for AES fallback, RSA signing, secure RNG wrappers
+cryptography>=41.0.0
+
+# Used for GCM/CBC/CTR mode building blocks
+pycryptodome>=3.19.0
+
+# ─── Serialisation ────────────────────────────────────────────
+# Used in examples for database record serialisation
+msgpack>=1.0.7
+
+# ─── Dev / Test / Benchmark ───────────────────────────────────
+pytest>=8.0.0
+pytest-cov>=5.0.0
